@@ -40,3 +40,7 @@ pip install streamlit streamlit-drawable-canvas Pillow
 
 #uruchomienie aplikacji
 streamlit run app.py
+```
+
+## Wersja online
+Aplikacja jest dostępna pod adresem: https://powerplanner.streamlit.app
